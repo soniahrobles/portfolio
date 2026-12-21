@@ -26,7 +26,7 @@ html {
 }
 
 body {
-  background-color: #fff7f8;
+  background-color: ##F5F1EA;
   color: #000000;
   font-family: "AppleGaramondLight", serif;
   overflow-x: hidden;
@@ -82,7 +82,7 @@ body::before {
 ========================= */
 .navbar {
   width: 100%;
-  background: #b86a81;
+  background: #7D5A44;
   display: flex;
   justify-content: space-between;
   align-items: center;
@@ -183,7 +183,7 @@ body::before {
 ========================= */
 .toggle {
   margin-top: 20px;
-  border: 2px solid #b86a81;
+  border: 2px solid #7D5A44;
   padding: 16px;
   cursor: pointer;
   font-size: 20px;
@@ -192,14 +192,14 @@ body::before {
 }
 
 .toggle:hover {
-  background: #b86a81;
+  background: #7D5A44;
   color: white;
 }
 
 .toggle-content {
   display: none;
   padding: 20px;
-  border: 2px solid #b86a81;
+  border: 2px solid #7D5A44;
   border-top: none;
   background: rgba(255,255,255,0.75);
   font-size: 18px;
@@ -292,15 +292,15 @@ width: 320px;
 .learn-btn {
   display: inline-block;
   margin-top: 20px;
-  border: 2px solid #b86a81;
+  border: 2px solid #7D5A44;
   padding: 12px 20px;
-  color: #b86a81;
+  color: #7D5A44;
   text-decoration: none;
   transition: 0.3s ease;
 }
 
 .learn-btn:hover {
-  background: #b86a81;
+  background: #7D5A44;
   color: white;
 }
 
